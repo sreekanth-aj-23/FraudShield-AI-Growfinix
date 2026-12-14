@@ -1,0 +1,35 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Trained models
+models/
+*.joblib
+*.pkl
+
+# Large datasets
+data/creditcard.csv
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# Generated outputs
+outputs/
+
+# IDE files
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
